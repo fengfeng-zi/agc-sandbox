@@ -1,6 +1,6 @@
 # agc-sandbox
 
-Teh setup guide for testing `auto-github-contributor` with Codex.
+The setup guide for testing `auto-github-contributor` with Codex.
 
 ## Purpose
 
